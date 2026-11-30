@@ -2,9 +2,9 @@
 title: Association Koulenga
 params:
   hero_text: |-
-    ![2026 3](le-village/Jardin%20école%202024.jpg "2026 3")
+    ![2026 3](le-village/Récolte%20oignons.jpg "2026 3")
 
-    \*\*Depuis le mois de juillet, la cagnotte "**Une goutte de soleil, un flot de vie"** a reçu un bon accueil chez nos amis et adhérents. Nous ne sommes malgré tout pas arrivés à la somme souhaitée pour réaliser le projet. La cagnotte reste ouverte, n'hésitez pas à en parler autour de vous ! \*\*
+    \*\*Depuis le mois de juillet, la cagnotte "**Une goutte de soleil, un flot de vie"** a reçu un bon accueil chez nos amis et adhérents que nous remercions pour leur don. Nous ne sommes malgré tout pas arrivés à la somme souhaitée pour réaliser le projet. La cagnotte reste ouverte, n'hésitez pas à en parler autour de vous ! \*\*
 
     **https://www.helloasso.com/associations/koulenga/formulaires/1**
 
