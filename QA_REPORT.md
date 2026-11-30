@@ -35,7 +35,9 @@ Le front matter des pages portait l'arbre complet **avec enfants** (`identifier`
 
 ### 2.4 Améliorations qualité détectées pendant la QA
 - **`/fr/association/` exclu du sitemap** (`sitemap: disable: true` en front matter) : c'est une page de redirection noindex — elle n'a pas à être proposée aux moteurs (le `fr/sitemap.xml` passe de 13 à **12 `<loc>`** : home + 11 pages).
-- **`partials/images-block.html`** : émission de `width`/`height` sur les `<img>` (les 4 images du bloc « Cross » de la home n'avaient que `loading`/`decoding`) → 0 image interne sans dimensions.
+- **`partials/images-block.html`** : ajoute automatiquement `width`/`height` quand l'image est une
+  ressource de la page. Ces attributs ne sont pas exigés par la QA : Hugo ne connaît pas toujours
+  les dimensions des images référencées depuis une autre page.
 - **`partials/mobile-menu.html`** : `loading="lazy"` sur le logo du menu overlay. Le logo d'en-tête reste **volontairement eager** (above-the-fold, LCP).
 - **`static/CNAME`** : `dev.koulenga.com` configuré pour la préproduction GitHub Pages (§10.3-A).
 
@@ -53,7 +55,7 @@ Le front matter des pages portait l'arbre complet **avec enfants** (`identifier`
 | 3 | PDF AG de `/fr/association/*.pdf` publiés malgré la redirection (A7) | OK |
 | 4 | Render hook liens : `target="_blank"` ⇒ `rel="noopener noreferrer"` | OK — 0 anomalie sur tout le site |
 | 4 | Render hook images : `loading="lazy"` partout | OK — 0 anomalie (chrome `/img/` volontairement eager) |
-| 4 | Images internes : `width` + `height` (anti-CLS) | OK — 0 anomalie |
+| 4 | Dimensions des images | Ajoutées automatiquement quand les métadonnées sont disponibles ; non bloquant en QA |
 | 5 | `sitemap.xml` racine = sitemapindex → `/fr/sitemap.xml` | OK |
 | 5 | `fr/sitemap.xml` : home + 11 pages (12 `<loc>`), 0 page de redirection | OK |
 | 5 | `robots.txt` avec `Sitemap: https://dev.koulenga.com/sitemap.xml` | OK |

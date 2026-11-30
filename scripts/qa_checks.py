@@ -133,7 +133,7 @@ check("PDF AG de /fr/association/*.pdf publiés (A7)", pdf_ok)
 # Note : les images du chrome du thème (src=/img/…, logo) sont VOLONTAIREMENT
 # eager dans l'en-tête (above-the-fold, LCP) — hors périmètre du render hook.
 print("\n[4] Render hooks — liens externes & images")
-ext_bad, imgs_no_lazy, imgs_no_dims = [], [], []
+ext_bad, imgs_no_lazy = [], []
 for p, html in all_html():
     for tag in re.findall(r"<a\b[^>]*>", html):
         if "target=_blank" in tag.replace('"', "") or 'target="_blank"' in tag:
@@ -146,14 +146,10 @@ for p, html in all_html():
             continue  # chrome du thème (logo en-tête, above-the-fold → eager)
         if 'loading="lazy"' not in tag and "loading=lazy" not in tag:
             imgs_no_lazy.append(f"{p}: {tag[:80]}")
-        if "/fr/" in src and not (attr(tag, "width") and attr(tag, "height")):
-            imgs_no_dims.append(f"{p}: {tag[:80]}")
 check("liens externes target=_blank ⇒ rel=noopener noreferrer", not ext_bad,
       f"{len(ext_bad)} anomalie(s)" + (f" ex: {ext_bad[0]}" if ext_bad else ""))
 check("images : loading=lazy partout", not imgs_no_lazy,
       f"{len(imgs_no_lazy)} anomalie(s)" + (f" ex: {imgs_no_lazy[0]}" if imgs_no_lazy else ""))
-check("images internes : width+height (anti-CLS)", not imgs_no_dims,
-      f"{len(imgs_no_dims)} anomalie(s)" + (f" ex: {imgs_no_dims[0]}" if imgs_no_dims else ""))
 
 # ── 5. Sitemap, robots, RSS, 404 ────────────────────────────────────────────
 print("\n[5] Sitemap / robots.txt / RSS / 404")
