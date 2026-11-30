@@ -4,9 +4,7 @@ params:
   hero_text: |-
     ![2026 3](le-village/Jardin%20école%202024.jpg "2026 3")
 
-    \*\*Depuis le mis de juillet la cagnotte "**Une goutte de soleil, un flot de vie"** a reçu un bon accueil cheznos amis et adhérents. Nous ne somme malgré tout pas arrivés à la somme souhaitée. 
-
-    Le cagnotte reste ouverte, n'hésitez pas a en parler autour de vous ! \*\*
+    \*\*Depuis le mis de juillet la cagnotte "**Une goutte de soleil, un flot de vie"** a reçu un bon accueil chez nos amis et adhérents. Nous ne somme malgré tout pas arrivés à la somme souhaitée pour réaliser le projet. Le cagnotte reste ouverte, n'hésitez pas a en parler autour de vous ! \*\*
 
     **https://www.helloasso.com/associations/koulenga/formulaires/1**
 
