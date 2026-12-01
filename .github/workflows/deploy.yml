@@ -45,6 +45,11 @@ jobs:
           lfs: false
           submodules: recursive # thème vendored — init s'il est en submodule
 
+      - name: Install Dart Sass
+        uses: jdx/mise-action@v5
+        with:
+          install_args: github:sass/dart-sass@1.105.1
+
       - name: Setup Pages
         id: pages
         uses: actions/configure-pages@v6
